@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# ... otras reglas ...
+
+# Ignorar todos los archivos .env
+.env
+.env.*
+.env*.local
+
+# PERO NO ignorar la plantilla de ejemplo
+!.env.example
